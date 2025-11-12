@@ -1,0 +1,163 @@
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #868686;
+      color: #333;
+      padding-bottom: 50px;
+
+    }
+    header {
+      background: linear-gradient(to right, #720101, #000000);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      box-sizing: border-box;
+      border-bottom: 10px solid rgb(0, 0, 0);
+      z-index: 900;
+      left: 200px;
+
+
+    }
+    section {
+      display: flex;
+      flex-direction: row;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      gap: 20px;         
+      justify-content: center;
+    }
+    .card {
+  opacity: 0.5;
+  width: 100%;
+  max-width: 450px;
+  margin: 10px auto;
+  padding: 20px;
+  box-sizing: border-box;
+  color: #ffffff;
+  border-radius: 10px;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  text-align: center;
+  background-color: #000000;
+  gap: 200px;
+
+      
+    }
+    @media (max-width: 768px) {
+  .card {
+    font-size: 16px;
+    padding: 15px;
+  }
+  .card p {
+  word-break: break-word;
+}
+@media (max-width: 600px) {
+    .sidebar {
+      position: relative;
+      width: 100%;
+      height: auto;
+    }
+
+    .content {
+      margin-left: 0;
+      padding: 10px;
+    }
+
+    footer {
+      left: 0;
+      width: 100%;
+    }
+  }
+
+}
+
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 350px;
+      height: 100vh;
+      background: linear-gradient(to bottom, #000000, #494949);
+      padding: 20px;
+      box-sizing: border-box;
+      border-right: 2px solid #6b6b6b;
+      overflow-y: auto;
+      z-index: 1000;
+
+    }
+
+.foto-perfil {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.sobre-mi h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #ffffff;
+  text-align: center;
+}
+
+.sobre-mi p {
+  font-size: 16px;
+  color: #ffffff;
+  text-align: center;
+}
+.main-container {
+  flex: 1;
+  margin-left: 350px;
+  margin-top: 200px; 
+  padding: 20px;
+
+}
+.iconos {
+  margin-top: 30px;
+}
+.iconos i {
+      font-size: 50px; 
+      margin: 0 15px;
+      color: #333;
+      transition: transform 0.3s, color 0.3s;
+    }
+
+    .iconos i:hover {
+      color: #007BFF;
+      transform: scale(1.2);
+
+    }
+.contacto {
+
+  background-color: rgb(134, 134, 134);
+  color: #ffffff;
+  
+}
+.contactos h4 {
+  color: #ffffff;
+  text-align: center;
+  margin-top: 50px;
+}
+.contactos li {
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+footer {
+      position: fixed;
+      bottom: 0;
+      left: 350;
+      width: 100%;
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 10px 0;
+      font-family: Arial, sans-serif;
+      width: calc(100% - 200px);
+
+
+    }
